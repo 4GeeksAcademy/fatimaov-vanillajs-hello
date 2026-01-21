@@ -3,3 +3,10 @@
 body{
     background: white;
 }
+
+div {
+    width: 500px;
+    margin: auto;
+    text-align: center;
+    margin-top: 50px;
+}
