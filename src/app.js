@@ -12,14 +12,14 @@ window.onload = function () {
   let what = ['my homework', 'my phone', 'the car'];
   let when = ['before the class', 'when I was sleeping', 'while I was exercising', 'during my lunch', 'while I was praying'];
 
-  function randomizer(arr) {
+  function excuseRandomizer(arr) {
     let excuse = ""
     for (let i=0;i<arr.length;i++) {
       excuse+= arr[i][Math.floor(Math.random() * arr[i].length)] + " ";
     }
     return excuse.trim()
   }
-  const words = [who,action,what,when]
+  const wordTypes = [who,action,what,when]
 
-  document.getElementById("excuse").innerHTML = `${randomizer(words)}`
+  document.getElementById("excuse").innerHTML = `${excuseRandomizer(wordTypes)}`
 };
